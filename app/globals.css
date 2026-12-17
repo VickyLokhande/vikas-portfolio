@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #3978e8; --soft: #dcebff; --accent: #ffb86b; --bg: #ffffff; --ink: #26354a;
+  --radius: 16px; --btn: 10px; --shadow: 0 6px 24px rgba(38, 53, 74, 0.08); --gap: 5rem; --font: system-ui, sans-serif;
+  --muted: color-mix(in srgb, var(--ink) 62%, white);
+  --line: color-mix(in srgb, var(--ink) 12%, white);
+}
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; }
+section[id] { scroll-margin-top: 4.5rem; }
+.card { border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--line); background: var(--bg); }
+.btn { border-radius: var(--btn); transition: transform .15s, box-shadow .15s, background .15s; }
+.btn:hover { transform: translateY(-1px); }
+.sec { padding-block: var(--gap); }
+.band { background: color-mix(in srgb, var(--soft) 40%, var(--bg)); }
+.chip { background: var(--soft); color: var(--ink); border-radius: 999px; padding: .25rem .8rem; font-size: .85em; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
